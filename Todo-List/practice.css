@@ -1,0 +1,149 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    padding: 20px;
+}
+
+/* ===================== Main Width ===================== */
+
+body {
+    max-width: 700px;
+    margin: auto;
+}
+
+/* ===================== Input ===================== */
+
+#input {
+    width: 100%;
+    padding: 14px;
+    font-size: 18px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    outline: none;
+}
+
+#input:focus {
+    border-color: #007bff;
+}
+
+/* ===================== Add Button ===================== */
+
+#btn {
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+#btn:active {
+    transform: scale(.98);
+}
+
+/* ===================== Error ===================== */
+
+#error {
+    color: red;
+    font-size: 16px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* ===================== Counters ===================== */
+
+#counter,
+#completeCount {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* ===================== Task List ===================== */
+
+#ul {
+    list-style: none;
+    margin-top: 20px;
+    padding: 0;
+}
+
+/* ===================== Task ===================== */
+
+#ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .1);
+
+    /* Long task text ko break karne ke liye */
+    overflow-wrap: anywhere;
+}
+
+/* ===================== Checkbox ===================== */
+
+#ul li input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+}
+
+/* ===================== Task Buttons ===================== */
+
+#ul li button {
+    margin-left: auto;
+    padding: 8px 14px;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+#ul li button:active {
+    transform: scale(.95);
+}
+
+/* ===================== Mobile ===================== */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 12px;
+    }
+
+    #input,
+    #btn {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    #counter,
+    #completeCount {
+        font-size: 16px;
+    }
+
+    #ul li {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    #ul li button {
+        padding: 7px 10px;
+        font-size: 14px;
+    }
+
+}
